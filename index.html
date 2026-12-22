@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Personal portfolio of Keerthana Mekala, a 3rd-year B.Tech student at Sankrithi School of Engineering interested in Web Development and Python Backend Development.">
+    <meta name="keywords"
+        content="Keerthana Mekala, B.Tech 3rd Year, Sankrithi School of Engineering, portfolio, HTML, CSS, JavaScript, Python Backend Development">
+    <meta name="author" content="Keerthana Mekala">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Keerthana Mekala | Web Development Portfolio">
+    <meta property="og:description"
+        content="Personal portfolio of Keerthana Mekala, a B.Tech student passionate about accessible web development and Python programming.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Keerthana Mekala | Web Development Portfolio">
+    <meta name="twitter:description"
+        content="Personal portfolio of Keerthana Mekala, a B.Tech student passionate about accessible web development and Python programming.">
+    <title>Keerthana Mekala | Web Development Portfolio</title>
+    <script>
+    (function () {
+        try {
+            const savedTheme = localStorage.getItem("portfolio-theme");
+            const theme = (savedTheme === "dark" || savedTheme === "light")
+                ? savedTheme
+                : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+
+            document.documentElement.setAttribute("data-theme", theme);
+        } catch (e) {
+            document.documentElement.setAttribute("data-theme", "light");
+        }
+    })();
+</script>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+    <!-- Font Awesome Icons -->
+<link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <header id="top">
+        <a class="skip-link" href="#main-content">Skip to main content</a>
+        <h1>Keerthana Mekala</h1>
+        <p>3rd-Year B.Tech Student | Web Development &amp; Python Learner</p>
+    </header>
+
+    
+<nav aria-label="Main navigation">
+    <ul>
+        <li>
+            <a href="index.html">
+                <i class="fa-solid fa-house" aria-hidden="true"></i>
+                Home
+            </a>
+        </li>
+
+        <li>
+            <a href="about.html">
+                <i class="fa-solid fa-user" aria-hidden="true"></i>
+                About
+            </a>
+        </li>
+
+        <li>
+            <a href="projects.html">
+                <i class="fa-solid fa-folder-open" aria-hidden="true"></i>
+                Projects
+            </a>
+        </li>
+
+        <li>
+            <a href="contact.html">
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                Contact
+            </a>
+        </li>
+    </ul>
+</nav>
+
+
+    <main id="main-content" tabindex="-1">
+        <section aria-labelledby="welcome-heading">
+            <h2 id="welcome-heading">Hello, I&apos;m Keerthana Mekala</h2>
+            <p>I am a 3rd-year B.Tech student at Sankrithi School of Engineering interested in Web Development and Python Backend Development. I enjoy building clean, accessible web pages using HTML, CSS, JavaScript, and Python.</p>
+            <figure>
+                <img src="images/profile.jpeg" alt="Portrait photograph of Keerthana Mekala" width="240" height="240">
+                <figcaption>Keerthana Mekala, 3rd-Year B.Tech Student at Sankrithi School of Engineering.</figcaption>
+            </figure>
+        </section>
+
+        <section aria-labelledby="objective-heading">
+            <h2 id="objective-heading">Career Objective</h2>
+            <p>To build a strong foundation in web development and Python backend programming, and to contribute to real-world software projects through internships and entry-level learning opportunities.</p>
+        </section>
+
+        <section aria-labelledby="highlights-heading">
+            <h2 id="highlights-heading">Explore My Portfolio</h2>
+
+            <article aria-labelledby="featured-work-heading">
+                <h3 id="featured-work-heading">Skills &amp; College Projects</h3>
+                <p>Explore my technical skills in HTML, CSS, JavaScript, and Python along with my Community Service Project and web development practice projects.</p>
+                <p><a href="projects.html">Explore Keerthana Mekala's skills and projects</a></p>
+            </article>
+
+            <aside aria-labelledby="resume-heading">
+                <h3 id="resume-heading">Resume &amp; Quick Links</h3>
+                <p>Learn more about my academic background, review my resume, or reach out to connect.</p>
+                <ul>
+                    <li><a href="about.html">Read more about Keerthana Mekala's education</a></li>
+                    <li><a href="resume/Resume2.pdf" target="_blank" rel="noopener noreferrer">View Keerthana Mekala's
+                            resume (PDF, opens in a new tab)</a></li>
+                    <li><a href="resume/Resume2.pdf" download="Keerthana_Mekala_Resume.pdf">Download Keerthana Mekala's
+                            resume (PDF)</a></li>
+                    <li><a href="contact.html">Contact Keerthana Mekala</a></li>
+                </ul>
+            </aside>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Keerthana Mekala. All rights reserved.</p>
+        <p><a href="#top">Back to top</a></p>
+    </footer>
+
+</body>
+
+</html>

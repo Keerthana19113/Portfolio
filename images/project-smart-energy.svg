@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Illustration of solar panels, sun, and sustainable village energy">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="panelGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" rx="18" fill="url(#skyGrad)"/>
+  <circle cx="515" cy="90" r="42" fill="#facc15"/>
+  <circle cx="515" cy="90" r="58" fill="#facc15" opacity="0.22"/>
+  <path d="M0 285 Q180 245 360 278 T640 265 L640 360 L0 360 Z" fill="#065f46"/>
+  <path d="M0 308 Q200 280 420 305 T640 296 L640 360 L0 360 Z" fill="#064e3b"/>
+  <!-- Solar Panel Array -->
+  <polygon points="110,275 160,165 370,165 320,275" fill="url(#panelGrad)" stroke="#93c5fd" stroke-width="4"/>
+  <line x1="215" y1="165" x2="165" y2="275" stroke="#60a5fa" stroke-width="2.5"/>
+  <line x1="265" y1="165" x2="215" y2="275" stroke="#60a5fa" stroke-width="2.5"/>
+  <line x1="315" y1="165" x2="265" y2="275" stroke="#60a5fa" stroke-width="2.5"/>
+  <line x1="143" y1="202" x2="353" y2="202" stroke="#60a5fa" stroke-width="2.5"/>
+  <line x1="126" y1="238" x2="336" y2="238" stroke="#60a5fa" stroke-width="2.5"/>
+  <rect x="208" y="275" width="16" height="32" fill="#cbd5e1"/>
+  <!-- Solar Streetlight -->
+  <rect x="462" y="155" width="8" height="140" fill="#e2e8f0"/>
+  <rect x="442" y="145" width="44" height="10" rx="3" fill="#1e3a8a" stroke="#93c5fd" stroke-width="2"/>
+  <path d="M462 170 L422 170" stroke="#e2e8f0" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="420" cy="176" rx="14" ry="6" fill="#fde047"/>
+  <polygon points="406,182 434,182 452,295 388,295" fill="#fef08a" opacity="0.18"/>
+</svg>
